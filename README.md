@@ -2,7 +2,7 @@
 
 React · Next.js · TypeScript. Hands-on as the primary engineer, and leading frontend
 teams — architecture, performance, and design systems on products that have to stay
-maintainable. 7+ years across a UAE marketplace platform I own end to end, enterprise
+maintainable. 8+ years across a UAE marketplace platform I own end to end, enterprise
 media for the Goethe-Institut and the Lindau Nobel Laureate Meetings, and a CMS that
 replaced a live Laravel and jQuery application screen by screen while shipping 40+
 releases behind a test gate.
